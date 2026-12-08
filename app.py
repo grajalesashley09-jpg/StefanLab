@@ -16,7 +16,7 @@ st.set_page_config(page_title='StefanLab · Gotas', page_icon='❄️', layout='
 st.markdown('''<style>
 .stApp {background:#f5f8fc;} h1,h2,h3 {color:#102e4a;}
 [data-testid="stMetric"] {background:white;border:1px solid #dce5ef;border-radius:12px;padding:15px;}
-.block-container {padding-top:2rem;} .eyebrow {color:#008b93;font-weight:700;letter-spacing:3px;font-size:12px;}
+.block-container {padding-top:6rem;} .eyebrow {color:#008b93;font-weight:700;letter-spacing:3px;font-size:12px;}
 </style>''',unsafe_allow_html=True)
 st.markdown('<div class="eyebrow">TERMODINÁMICA EXPERIMENTAL · UNIVERSIDAD DE PANAMÁ</div>',unsafe_allow_html=True)
 st.title('StefanLab — Congelación de gotas')
