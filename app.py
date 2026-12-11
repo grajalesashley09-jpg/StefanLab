@@ -11,7 +11,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from modelo import Parametros, simular, referencia, tabla, leer_experimento, comparar
-
+from resultados import mostrar_resultados
 st.set_page_config(page_title='StefanLab · Gotas', page_icon='❄️', layout='wide')
 st.markdown('''<style>
 .stApp {background:#f5f8fc;} h1,h2,h3 {color:#102e4a;}
@@ -175,6 +175,8 @@ with comp:
             comparison=None;metrics=None;st.error(f'No se pudo comparar: {e}')
 
 with obs:
+    mostrar_resultados()
+    st.divider()
     st.subheader('Registro visual del ensayo')
     st.write('Cargue fotografías o un video original. Este visor no mide automáticamente ni identifica mecanismos físicos.')
     media=st.file_uploader('Fotos o video local',type=['png','jpg','jpeg','mp4','webm'],accept_multiple_files=True)
